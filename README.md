@@ -94,7 +94,9 @@ index.html
 ~~~
 ## OUTPUT
 
-<img width="1385" height="696" alt="image" src="https://github.com/user-attachments/assets/44ae1911-7869-4ae5-bad5-11e714e22e61" />
+<img width="622" height="272" alt="image" src="https://github.com/user-attachments/assets/cd5e6c6b-4f6e-4a15-884d-39fc4fa89377" />
+<img width="408" height="152" alt="image" src="https://github.com/user-attachments/assets/cd71df62-2472-4229-ad35-3d05ea88a675" />
+
 
 ## Result
 Thus the socket for HTTP for web page upload and download created and Executed
